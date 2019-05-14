@@ -1,4 +1,4 @@
-'''
+···
 package main
 
 import (
@@ -33,7 +33,7 @@ func dbGet(key string) (string, error) {
         return string(value[:]), err
 }
 
-'''
+···
 
 1万次读写约8秒
 '''
